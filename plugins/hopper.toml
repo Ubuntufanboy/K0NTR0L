@@ -1,0 +1,10 @@
+# K0NTR0L plugin for the test game Hopper (python -m games.play hopper)
+name = "Hopper"
+window = "Hopper"
+about = "Side-scrolling platformer: run right to the glowing crystal gate at the end of the level. Stomp beetles and birds by landing on them; spike-balls hurt if touched. Falling in a pit costs a life."
+
+[keys]
+left = "run left"
+right = "run right"
+z = "jump (hold longer to jump higher)"
+x = "throw a star forward (defeats any enemy it hits)"

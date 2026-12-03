@@ -1,0 +1,677 @@
+{
+ "bal_acc_train_phr": 0.9527821240814035,
+ "bal_acc_heldout_phr": 0.8788840701474824,
+ "place_acc": 1.0,
+ "lap_acc": 1.0,
+ "item_acc": 1.0,
+ "ece": 0.009761026296684244,
+ "steer_acc": 0.7794117647058824,
+ "thr_acc": 0.6841432225063938,
+ "per_fact": {
+  "car_ahead_close": {
+   "train_phr": [
+    0.91,
+    0.911,
+    0.91,
+    0.909,
+    0.906,
+    0.901,
+    0.91,
+    0.873,
+    0.908
+   ],
+   "heldout_phr": [
+    0.912,
+    0.498
+   ],
+   "precision@0.6": 0.872,
+   "recall@0.6": 0.909
+  },
+  "car_behind_close": {
+   "train_phr": [
+    0.919,
+    0.904,
+    0.921,
+    0.915,
+    0.907,
+    0.914,
+    0.919,
+    0.914,
+    0.92
+   ],
+   "heldout_phr": [
+    0.877,
+    0.867
+   ],
+   "precision@0.6": 0.882,
+   "recall@0.6": 0.957
+  },
+  "car_left": {
+   "train_phr": [
+    0.918,
+    0.92,
+    0.912,
+    0.923,
+    0.917,
+    0.918
+   ],
+   "heldout_phr": [
+    0.91
+   ],
+   "precision@0.6": 0.828,
+   "recall@0.6": 0.87
+  },
+  "car_right": {
+   "train_phr": [
+    0.908,
+    0.914,
+    0.903,
+    0.905,
+    0.92,
+    0.906
+   ],
+   "heldout_phr": [
+    0.887
+   ],
+   "precision@0.6": 0.842,
+   "recall@0.6": 0.823
+  },
+  "pack": {
+   "train_phr": [
+    0.864,
+    0.879,
+    0.896,
+    0.883,
+    0.864,
+    0.894,
+    0.876,
+    0.872
+   ],
+   "heldout_phr": [
+    0.621
+   ],
+   "precision@0.6": 0.91,
+   "recall@0.6": 0.886
+  },
+  "alone": {
+   "train_phr": [
+    0.98,
+    0.979,
+    0.979,
+    0.981,
+    0.983,
+    0.981,
+    0.979,
+    0.981
+   ],
+   "heldout_phr": [
+    0.981
+   ],
+   "precision@0.6": 0.907,
+   "recall@0.6": 0.968
+  },
+  "box_ahead": {
+   "train_phr": [
+    0.966,
+    0.971,
+    0.975,
+    0.972,
+    0.972,
+    0.969,
+    0.97,
+    0.972
+   ],
+   "heldout_phr": [
+    0.625,
+    0.954
+   ],
+   "precision@0.6": 0.922,
+   "recall@0.6": 0.954
+  },
+  "oil_ahead": {
+   "train_phr": [
+    0.926,
+    0.92,
+    0.903,
+    0.873,
+    0.891,
+    0.897,
+    0.909,
+    0.891
+   ],
+   "heldout_phr": [
+    0.718,
+    0.885
+   ],
+   "precision@0.6": 0.855,
+   "recall@0.6": 0.783
+  },
+  "rocket_near": {
+   "train_phr": [
+    0.853,
+    0.877,
+    0.877,
+    0.812,
+    0.802,
+    0.845,
+    0.836,
+    0.861
+   ],
+   "heldout_phr": [
+    0.827,
+    0.886
+   ],
+   "precision@0.6": 0.72,
+   "recall@0.6": 0.644
+  },
+  "offtrack": {
+   "train_phr": [
+    0.894,
+    0.916,
+    0.899,
+    0.9,
+    0.92,
+    0.892,
+    0.874,
+    0.885
+   ],
+   "heldout_phr": [
+    0.917,
+    0.836
+   ],
+   "precision@0.6": 0.502,
+   "recall@0.6": 0.774
+  },
+  "turn_left_ahead": {
+   "train_phr": [
+    0.931,
+    0.932,
+    0.926,
+    0.931,
+    0.928,
+    0.927,
+    0.927,
+    0.93
+   ],
+   "heldout_phr": [
+    0.928
+   ],
+   "precision@0.6": 0.755,
+   "recall@0.6": 0.897
+  },
+  "turn_right_ahead": {
+   "train_phr": [
+    0.958,
+    0.958,
+    0.957,
+    0.957,
+    0.957,
+    0.956,
+    0.956,
+    0.959
+   ],
+   "heldout_phr": [
+    0.959
+   ],
+   "precision@0.6": 0.892,
+   "recall@0.6": 0.922
+  },
+  "straight_ahead": {
+   "train_phr": [
+    0.91,
+    0.909,
+    0.908,
+    0.91,
+    0.911,
+    0.912,
+    0.912
+   ],
+   "heldout_phr": [
+    0.861
+   ],
+   "precision@0.6": 0.755,
+   "recall@0.6": 0.903
+  },
+  "spinning": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.993
+   ],
+   "heldout_phr": [
+    1.0
+   ],
+   "precision@0.6": 0.879,
+   "recall@0.6": 1.0
+  },
+  "boosting": {
+   "train_phr": [
+    0.999,
+    1.0,
+    1.0,
+    1.0,
+    0.997,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    0.512
+   ],
+   "precision@0.6": 0.994,
+   "recall@0.6": 0.996
+  },
+  "shielded": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    0.996
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "final_lap": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    0.452
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "has_item": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "no_item": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.999,
+    0.999
+   ],
+   "heldout_phr": [
+    0.999
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "item_boost": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.997
+   ],
+   "heldout_phr": [
+    0.974
+   ],
+   "precision@0.6": 0.998,
+   "recall@0.6": 1.0
+  },
+  "item_oil": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "item_rocket": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "item_shield": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    0.494
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "fast": {
+   "train_phr": [
+    0.902,
+    0.909,
+    0.909,
+    0.908,
+    0.909,
+    0.896,
+    0.908
+   ],
+   "heldout_phr": [
+    0.514
+   ],
+   "precision@0.6": 0.942,
+   "recall@0.6": 0.87
+  },
+  "slow": {
+   "train_phr": [
+    0.866,
+    0.858,
+    0.844,
+    0.666,
+    0.859,
+    0.855,
+    0.827
+   ],
+   "heldout_phr": [
+    0.76
+   ],
+   "precision@0.6": 0.481,
+   "recall@0.6": 0.509
+  },
+  "stopped": {
+   "train_phr": [
+    0.966,
+    0.973,
+    0.964,
+    0.968,
+    0.704,
+    0.977
+   ],
+   "heldout_phr": [
+    0.84
+   ],
+   "precision@0.6": 0.743,
+   "recall@0.6": 0.788
+  },
+  "rival_near_ahead": {
+   "train_phr": [
+    0.931,
+    0.937,
+    0.937,
+    0.933,
+    0.939,
+    0.941,
+    0.942
+   ],
+   "heldout_phr": [
+    0.548
+   ],
+   "precision@0.6": 0.99,
+   "recall@0.6": 0.868
+  },
+  "rival_near_behind": {
+   "train_phr": [
+    0.909,
+    0.908,
+    0.884,
+    0.915,
+    0.926,
+    0.913,
+    0.88
+   ],
+   "heldout_phr": [
+    0.903
+   ],
+   "precision@0.6": 0.971,
+   "recall@0.6": 0.889
+  },
+  "big_lead": {
+   "train_phr": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "heldout_phr": [
+    null
+   ],
+   "precision@0.6": null,
+   "recall@0.6": null
+  },
+  "far_behind": {
+   "train_phr": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "heldout_phr": [
+    null
+   ],
+   "precision@0.6": null,
+   "recall@0.6": null
+  },
+  "leading": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "last": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "countdown": {
+   "train_phr": [
+    0.949,
+    0.898,
+    0.949,
+    0.848,
+    0.949
+   ],
+   "heldout_phr": [
+    0.888
+   ],
+   "precision@0.6": 0.981,
+   "recall@0.6": 0.742
+  },
+  "place_1": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0,
+    0.89
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "place_2": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    0.995,
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "place_3": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    0.998,
+    0.999
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "place_4": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0,
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "place_5": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    0.999,
+    1.0
+   ],
+   "heldout_phr": [
+    0.993,
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "place_6": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0,
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "lap_1": {
+   "train_phr": [
+    0.999,
+    1.0,
+    1.0,
+    0.998
+   ],
+   "heldout_phr": [
+    1.0
+   ],
+   "precision@0.6": 0.998,
+   "recall@0.6": 1.0
+  },
+  "lap_2": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    1.0
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  },
+  "lap_3": {
+   "train_phr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "heldout_phr": [
+    0.998
+   ],
+   "precision@0.6": 1.0,
+   "recall@0.6": 1.0
+  }
+ },
+ "temperature": 1.0
+}

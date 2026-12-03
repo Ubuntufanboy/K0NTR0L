@@ -1,0 +1,21 @@
+# K0NTR0L plugin template. Only `name` and `[keys]` are required.
+name = "My Game"
+window = "My Game"            # part of the game's window title (OBS window capture + keyboard focus)
+about = "One or two sentences a player would read on the box."
+# hints = ["anything the manual says that helps", "..."]
+# watch = ["a statement K0NTR0L should always report on"]
+# crop = [0.0, 0.0, 1.0, 1.0]   # keep part of the captured frame (x0, y0, x1, y1 as fractions)
+
+[keys]
+# key = "what it does, in a player's words". Use move/steer/walk/run + a direction for movement keys,
+# "jump" for jump keys, "accelerate"/"brake" for speed keys.
+left = "move left"
+right = "move right"
+z = "jump"
+x = "attack"
+
+# Optional: numbers to read from the HUD with OCR when the built-in parser (POS 3/6, LAP 2/3, SCORE 120, 3rd,
+# 1:23.4, LIVES 3 ...) does not understand your game's format. First regex group = the value.
+# [readouts.place]
+# pattern = "(\\d)\\s*/\\s*\\d"
+# lower_is_better = true

@@ -1,0 +1,12 @@
+# K0NTR0L plugin for the test game Starsweep (python -m games.play starsweep)
+name = "Starsweep"
+window = "Starsweep"
+about = "Space shooter: your cyan ship flies at the bottom of the screen. Shoot drones and rocks, dodge the orange enemy shots, grab P (double shot) and S (shield) pickups. Survive 120 seconds."
+
+[keys]
+left = "move left"
+right = "move right"
+up = "move up"
+down = "move down"
+z = "fire (hold to keep firing)"
+x = "bomb: destroys everything on screen (only 2)"

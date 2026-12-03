@@ -1,0 +1,11 @@
+# K0NTR0L plugin for the test game Skyline Rush (python -m games.play skyline)
+name = "Skyline Rush"
+window = "Skyline Rush"
+about = "3D kart race seen from behind your white car: 6 cars, 3 laps. Drive through the floating item boxes to get an item. POS shows your place, LAP the lap."
+
+[keys]
+up = "accelerate"
+down = "brake"
+left = "steer left"
+right = "steer right"
+space = "use the item you are holding (boost, missile or oil)"

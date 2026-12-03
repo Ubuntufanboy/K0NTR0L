@@ -1,0 +1,11 @@
+# K0NTR0L plugin for the test game Turbo Tumble (python -m games.play tumble)
+name = "Turbo Tumble"
+window = "Turbo Tumble"
+about = "Top-down kart racing against 5 computer cars, 3 laps. Drive through item boxes to get items."
+
+[keys]
+up = "accelerate"
+down = "brake / reverse"
+left = "steer left"
+right = "steer right"
+space = "use the item you are holding (boost, oil, rocket or shield)"

@@ -1,0 +1,13 @@
+# Super Mario Bros. in the FCEUX emulator (default FCEUX keyboard mapping). A third-party test: K0NTR0L knows nothing
+# about this game beyond what is written here.
+name = "Super Mario Bros. (NES, played in the FCEUX emulator)"
+window = "FCEUX"
+about = "Side-scrolling platformer: Mario runs right through the level to the flag pole, jumping over gaps and enemies. Stomp enemies by landing on them."
+
+[keys]
+left = "move left"
+right = "move right"
+down = "crouch / go down a pipe"
+f = "jump (A button; hold longer to jump higher)"
+d = "run faster / throw fireballs (B button)"
+enter = "start / pause"

@@ -1,0 +1,9 @@
+{
+ "open_clip:ViT-B-16-SigLIP2-256/webli": {
+  "a": 8.064,
+  "c": -0.02445,
+  "tau": 0.01,
+  "level_a": 16.98,
+  "level_c": 0.02375
+ }
+}

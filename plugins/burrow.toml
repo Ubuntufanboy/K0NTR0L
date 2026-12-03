@@ -1,0 +1,11 @@
+# K0NTR0L plugin for the test game Burrow (python -m games.play burrow)
+name = "Burrow"
+window = "Burrow"
+about = "Top-down digging game: you are a pink mole tunnelling through brown earth. Collect the blue gems, avoid the red beetles that crawl through your tunnels and the grey rocks that fall into tunnels."
+
+[keys]
+up = "move up (digs through earth)"
+down = "move down (digs through earth)"
+left = "move left (digs through earth)"
+right = "move right (digs through earth)"
+space = "drop a firecracker that blasts beetles next to you (only 3)"
