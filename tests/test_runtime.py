@@ -20,8 +20,15 @@ def k():
 
 @pytest.fixture(scope="module")
 def frame():
-    d = np.load(sorted(glob.glob("data/tumble/val/shard_*.npz"))[0])
-    return d["frames"][200]
+    shards = sorted(glob.glob("data/tumble/val/shard_*.npz"))
+    if shards:  # a recorded validation frame, when the local dataset exists
+        return np.load(shards[0])["frames"][200]
+    # otherwise render one: 200 ticks into a Turbo Tumble race (same 256x256x3 uint8 frame)
+    from games.tumble.game import TumbleGame
+    g = TumbleGame(seed=7)
+    for _ in range(200):
+        g.step({"accel": True})
+    return g.frame()
 
 
 def test_step_and_actuate(k, frame):
