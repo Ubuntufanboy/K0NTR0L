@@ -12,7 +12,7 @@ You give it a game's keys, a plain-English description of each, and an instructi
 ![OBS](https://img.shields.io/badge/capture-OBS%20websocket-302E31?logo=obsstudio&logoColor=white)
 ![Linux X11](https://img.shields.io/badge/platform-Linux%20%2F%20X11-FCC624?logo=linux&logoColor=black)
 
-<img src="docs/media/hero.gif" width="720" alt="K0NTR0L driving a kart race while an LLM gives it standing orders">
+<img src="docs/media/hero.webp" width="720" alt="K0NTR0L driving a kart race while an LLM gives it standing orders">
 
 </div>
 
@@ -66,13 +66,13 @@ It was built and tested on five original games written for the job. **Burrow** w
 
 <table>
 <tr>
-<td align="center"><img src="docs/media/game_skyline.gif" height="180" alt="Skyline Rush"><br><sub><b>Skyline Rush</b><br>chase-cam racer</sub></td>
-<td align="center"><img src="docs/media/game_tumble.gif" height="180" alt="Turbo Tumble"><br><sub><b>Turbo Tumble</b><br>top-down kart racer</sub></td>
-<td align="center"><img src="docs/media/game_hopper.gif" height="180" alt="Hopper"><br><sub><b>Hopper</b><br>platformer</sub></td>
+<td align="center"><img src="docs/media/game_skyline.webp" height="180" alt="Skyline Rush"><br><sub><b>Skyline Rush</b><br>chase-cam racer</sub></td>
+<td align="center"><img src="docs/media/game_tumble.webp" height="180" alt="Turbo Tumble"><br><sub><b>Turbo Tumble</b><br>top-down kart racer</sub></td>
+<td align="center"><img src="docs/media/game_hopper.webp" height="180" alt="Hopper"><br><sub><b>Hopper</b><br>platformer</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/game_starsweep.gif" height="180" alt="Starsweep"><br><sub><b>Starsweep</b><br>shooter</sub></td>
-<td align="center"><img src="docs/media/game_burrow.gif" height="180" alt="Burrow"><br><sub><b>Burrow</b><br>digging game, <b>held out</b></sub></td>
+<td align="center"><img src="docs/media/game_starsweep.webp" height="180" alt="Starsweep"><br><sub><b>Starsweep</b><br>shooter</sub></td>
+<td align="center"><img src="docs/media/game_burrow.webp" height="180" alt="Burrow"><br><sub><b>Burrow</b><br>digging game, <b>held out</b></sub></td>
 <td align="center"><sub>Play any of them yourself:<br><code>python -m games.play skyline</code></sub></td>
 </tr>
 </table>
